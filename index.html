@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080837">
+  <title>Happy New Year Dishaaaaa ♥ 2027</title>
+  <meta name="description" content="A little midnight surprise for Disha.">
+  <link rel="icon" href="assets/heart.svg">
+  <link rel="preload" href="assets/midnight.png" as="image">
+  <link rel="preload" href="assets/DMMono_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="pixels.js"></script>
+  <script defer src="sky.js"></script>
+  <script defer src="story.js"></script>
+</head>
+<body>
+  <div class="world" aria-hidden="true">
+    <div class="land"><img src="assets/midnight.png" alt=""><i class="together"></i></div>
+    <div class="moon"></div>
+    <div class="veil"></div>
+    <canvas id="sky"></canvas>
+  </div>
+  <header>
+    <div class="hearts" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="tools">
+      <button id="audio" aria-label="Turn sound effects off" aria-pressed="true" title="Sound effects">
+        <svg viewBox="0 0 20 20"><path d="M1 7h4V5h2V3h3v14H7v-2H5v-2H1Z"/><path class="on" d="M12 7h2v6h-2zM15 4h2v2h-2zM17 6h2v8h-2zM15 14h2v2h-2z"/><path class="off" d="M12 7h2v2h-2zM16 7h2v2h-2zM14 9h2v2h-2zM12 11h2v2h-2zM16 11h2v2h-2z"/></svg>
+      </button>
+      <button id="full" aria-label="Enter full screen" title="Full screen">
+        <svg viewBox="0 0 20 20"><path class="expand" d="M1 1h7v2H3v5H1zM19 1h-7v2h5v5h2zM1 19h7v-2H3v-5H1zM19 19h-7v-2h5v-5h2z"/><path class="shrink" d="M8 8H1V6h5V1h2zM12 8h7V6h-5V1h-2zM8 12H1v2h5v5h2zM12 12h7v2h-5v5h-2z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section id="hello" aria-labelledby="greeting">
+      <div class="year" aria-label="2027"><i></i><b data-pixels="2027"></b><i></i></div>
+      <h1 id="greeting" aria-label="Happy New Year Dishaaaaa">
+        <span data-pixels="Happy New Year" class="happy"></span>
+        <span class="name"><span data-pixels="Dishaaaaa"></span><i class="cursor"></i></span>
+      </h1>
+      <p class="intro">I wanted to be the first to wish you<br> a Happy New Year because<br class="narrow"> <em>2027 starts with you.</em></p>
+      <button class="action" id="begin"><span class="mail" aria-hidden="true"></span>See how I am wishing you<span class="chevron"></span></button>
+    </section>
+    <section id="show" hidden aria-label="Heart fireworks">
+      <div class="bigyear" data-pixels="2027" aria-label="2027"></div>
+      <button class="skip" id="skip">Read my note <span class="chevron"></span></button>
+    </section>
+    <section id="note" hidden aria-labelledby="letterTitle">
+      <article>
+        <div class="paper-head"><span class="mail" aria-hidden="true"></span>01 JAN 2027</div>
+        <h2 id="letterTitle">A note for Disha</h2>
+        <p>In 2027 I just want more of us.</p>
+        <p>More of our late-night calls. More of your chatpati baatein. And more days when I get to see that smile in person.</p>
+        <p>I want to love you even more and make more ordinary days feel special for you.</p>
+        <div class="signature">Yours, Daksh <i></i></div>
+      </article>
+      <button class="action" id="next">Next <span class="chevron"></span></button>
+    </section>
+    <section id="wishes" hidden aria-labelledby="wishTitle">
+      <h2 id="wishTitle" aria-label="Three wishes" data-pixels="Three wishes"></h2>
+      <p id="hint">Tap each rocket to reveal a wish</p>
+      <div class="launchpad">
+        <button class="rocket" aria-label="Launch wish one"><span></span><b>01</b></button>
+        <button class="rocket" aria-label="Launch wish two"><span></span><b>02</b></button>
+        <button class="rocket" aria-label="Launch wish three"><span></span><b>03</b></button>
+      </div>
+      <div id="message" aria-live="polite"></div>
+      <button class="action" id="promiseBtn" hidden>One last promise <span class="chevron"></span></button>
+    </section>
+    <section id="promise" hidden aria-labelledby="promiseTitle">
+      <div id="bouquet" role="img" aria-label="Pink and white roses tied with a pink bow"></div>
+      <h2 id="promiseTitle" data-pixels="I promise" aria-label="I promise"></h2>
+      <p>I will always choose you.<br>I will always be the one cheering<br>the loudest for you.</p>
+      <p>And yes, more pink and white roses<br>for you this year, Dishaaaaa jiii!</p>
+      <div class="love">With love, Daksh <i></i></div>
+      <button id="replay" class="skip">
+        <svg viewBox="0 0 16 16"><path d="M1 1h2v3h2V2h7v2H6v2H4v1h4v2H1ZM12 4h2v2h-2zM14 6h2v6h-2zM12 12h2v2h-2zM5 14h7v2H5ZM3 12h2v2H3Z"/></svg> Play again
+      </button>
+    </section>
+  </main>
+  <noscript>Please turn on JavaScript to see your surprise, Disha.</noscript>
+</body>
+</html>
